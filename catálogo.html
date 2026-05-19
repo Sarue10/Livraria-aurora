@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo — Livraria Aurora</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="catalogo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <span class="header-promo"><i class="fas fa-truck"></i> Frete grátis em compras acima de R$ 99</span>
+                    <div class="header-links">
+                        <a href="#"><i class="fas fa-phone"></i> (11) 4002-8922</a>
+                        <a href="#"><i class="fas fa-envelope"></i> contato@livrariaaurora.com.br</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <span>Livraria Aurora</span>
+                    </a>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Busque por título, autor ou ISBN...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="header-actions">
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Entrar</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-heart"></i>
+                            <span>Favoritos</span>
+                        </a>
+                        <a href="#" class="action-btn cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                            <span>Carrinho</span>
+                        </a>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav" id="mainNav">
+            <div class="container">
+                <ul class="nav-list">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="catálogo.html" class="active">Catálogo</a></li>
+                    <li><a href="lancamentos.html">Lançamentos</a></li>
+                    <li><a href="#">Mais Vendidos</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="index.html"><i class="fas fa-home"></i> Início</a>
+                <span class="breadcrumb-sep"><i class="fas fa-chevron-right"></i></span>
+                <span class="breadcrumb-current">Catálogo</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Catálogo de Livros</h1>
+            <p>Explore nosso acervo completo com mais de 50.000 títulos</p>
+        </div>
+    </section>
+
+    <!-- Catalog Layout -->
+    <section class="catalog">
+        <div class="container">
+            <div class="catalog-layout">
+                <!-- Sidebar Filters -->
+                <aside class="catalog-sidebar" id="catalogSidebar">
+                    <div class="sidebar-header">
+                        <h3><i class="fas fa-filter"></i> Filtros</h3>
+                        <button class="sidebar-close" id="sidebarClose"><i class="fas fa-times"></i></button>
+                    </div>
+
+                    <!-- Active Filters -->
+                    <div class="active-filters" id="activeFilters">
+                        <div class="filter-tag">
+                            <span>Ficção</span>
+                            <button><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="filter-tag">
+                            <span>R$ 30 - R$ 60</span>
+                            <button><i class="fas fa-times"></i></button>
+                        </div>
+                        <button class="clear-filters">Limpar tudo</button>
+                    </div>
+
+                    <!-- Categories Filter -->
+                    <div class="filter-group">
+                        <div class="filter-title">
+                            <span>Categorias</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="filter-content">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Ficção <span class="filter-count">2.450</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Não-Ficção <span class="filter-count">1.820</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Romance <span class="filter-count">1.340</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Suspense <span class="filter-count">980</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Fantasia <span class="filter-count">1.560</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Biografia <span class="filter-count">720</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Ciências <span class="filter-count">890</span></span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">História <span class="filter-count">650</span></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+                        <div class="filter-title">
+                            <span>Faixa de Preço</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="filter-content">
+                            <div class="price-range">
+                                <div class="price-inputs">
+                                    <div class="price-field">
+                                        <span>R$</span>
+                                        <input type="number" value="30" min="0">
+                                    </div>
+                                    <span class="price-sep">—</span>
+                                    <div class="price-field">
+                                        <span>R$</span>
+                                        <input type="number" value="60" min="0">
+                                    </div>
+                                </div>
+                                <div class="price-slider">
+                                    <div class="slider-track"></div>
+                                    <div class="slider-range" style="left: 20%; right: 40%;"></div>
+                                    <div class="slider-thumb" style="left: 20%;"></div>
+                                    <div class="slider-thumb" style="right: 40%;"></div>
+                                </div>
+                                <div class="price-presets">
+                                    <button class="preset-btn active">Até R$ 30</button>
+                                    <button class="preset-btn">R$ 30 - 60</button>
+                                    <button class="preset-btn">R$ 60 - 100</button>
+                                    <button class="preset-btn">Acima de R$ 100</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rating Filter -->
+                    <div class="filter-group">
+                        <div class="filter-title">
+                            <span>Avaliação</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="filter-content">
+                            <label class="filter-radio">
+                                <input type="radio" name="rating" checked>
+                                <span class="radiomark"></span>
+                                <span class="filter-label">
+                                    <span class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </span>
+                                    <span>5 estrelas</span>
+                                </span>
+                            </label>
+                            <label class="filter-radio">
+                                <input type="radio" name="rating">
+                                <span class="radiomark"></span>
+                                <span class="filter-label">
+                                    <span class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </span>
+                                    <span>4+ estrelas</span>
+                                </span>
+                            </label>
+                            <label class="filter-radio">
+                                <input type="radio" name="rating">
+                                <span class="radiomark"></span>
+                                <span class="filter-label">
+                                    <span class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </span>
+                                    <span>3+ estrelas</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Format Filter -->
+                    <div class="filter-group">
+                        <div class="filter-title">
+                            <span>Formato</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="filter-content">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Capa Dura</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Capa Brochura</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">E-book</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Audiobook</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Language Filter -->
+                    <div class="filter-group">
+                        <div class="filter-title">
+                            <span>Idioma</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="filter-content">
+                            <label class="filter-checkbox">
+                                <input type="checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Português</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Inglês</span>
+                            </label>
+                            <label class="filter-checkbox">
+                                <input type="checkbox">
+                                <span class="checkmark"></span>
+                                <span class="filter-label">Espanhol</span>
+                            </label>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="catalog-main">
+                    <!-- Toolbar -->
+                    <div class="catalog-toolbar">
+                        <div class="toolbar-left">
+                            <button class="filter-toggle" id="filterToggle">
+                                <i class="fas fa-filter"></i>
+                                <span>Filtros</span>
+                            </button>
+                            <span class="results-count">Mostrando <strong>1.240</strong> resultados</span>
+                        </div>
+                        <div class="toolbar-right">
+                            <div class="sort-dropdown">
+                                <span>Ordenar por:</span>
+                                <select>
+                                    <option>Mais Relevantes</option>
+                                    <option>Preço: Menor → Maior</option>
+                                    <option>Preço: Maior → Menor</option>
+                                    <option>Mais Vendidos</option>
+                                    <option>Mais Avaliados</option>
+                                    <option>Lançamentos</option>
+                                </select>
+                            </div>
+                            <div class="view-toggle">
+                                <button class="view-btn active" data-view="grid"><i class="fas fa-th-large"></i></button>
+                                <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Books Grid -->
+                    <div class="catalog-books-grid" id="catalogBooks">
+                        <div class="book-card">
+                            <div class="book-badge">Novo</div>
+                            <div class="book-image">
+                                <img src="img/O Abismo de Celina.jpg" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>O Abismo de Celina</h3>
+                                <p class="book-author">Ariani Castelo</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>(128)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-old">R$ 59,90</span>
+                                    <span class="price-current">R$ 47,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge badge-sale">-20%</div>
+                            <div class="book-image">
+                                <img src="img/asas reluzentes.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Fantasia Romantica</span>
+                                <h3>Asas Relusentes</h3>
+                                <p class="book-author">Alisson Safat</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span>(342)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-old">R$ 79,90</span>
+                                    <span class="price-current">R$ 63,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-image">
+                                <img src="img/Quarta Asa.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Fantasia Romantica</span>
+                                <h3>Quarta Asas</h3>
+                                <p class="book-author">Rebecca Yarros</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span>(89)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 54,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge">Novo</div>
+                            <div class="book-image">
+                                <img src="img/cordialmente cruel.jpg" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>Cordialmente Cruel</h3>
+                                <p class="book-author">Maureen Jonshon</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>(256)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 69,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge badge-sale">-30%</div>
+                            <div class="book-image">
+                                <img src="img/melhor do  que nos filmes.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>Melhor do que nos filmes</h3>
+                                <p class="book-author">Lynn Painter</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span>(512)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-old">R$ 49,90</span>
+                                    <span class="price-current">R$ 34,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-image">
+                                <img src="img/A Mecânica do Amor.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>A mecanica do amor</h3>
+                                <p class="book-author">Pedro Henrique</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>(178)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 59,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge">Novo</div>
+                            <div class="book-image">
+                                <img src="img/nightfall.jpg" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Dark Romance</span>
+                                <h3>Nightfall</h3>
+                                <p class="book-author">Penelope Douglas</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span>(203)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 44,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge badge-sale">-15%</div>
+                            <div class="book-image">
+                                <img src="img/O beijo da neve.jpg" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>O beijo da neve</h3>
+                                <p class="book-author">Babi A.Sette</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span>(445)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-old">R$ 64,90</span>
+                                    <span class="price-current">R$ 55,10</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-image">
+                                <img src="img/amor em ronma.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>Amor em Roma</h3>
+                                <p class="book-author">Sarah Adams</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>(167)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 39,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge badge-sale">-25%</div>
+                            <div class="book-image">
+                                <img src="img/uma farsa de amor.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Romance</span>
+                                <h3>Uma farsa de amor</h3>
+                                <p class="book-author">Elena Armas</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span>(98)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-old">R$ 89,90</span>
+                                    <span class="price-current">R$ 67,40</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-badge">Novo</div>
+                            <div class="book-image">
+                                <img src="img/a empregada.jpg" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Suspense</span>
+                                <h3>A empregada</h3>
+                                <p class="book-author">Freida Mc Fadden</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span>(312)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 29,90</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="book-card">
+                            <div class="book-image">
+                                <img src="img/verity.webp" alt="Capa do livro">
+                                <div class="book-overlay">
+                                    <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                                    <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                            <div class="book-info">
+                                <span class="book-category">Suspense</span>
+                                <h3>Verity</h3>
+                                <p class="book-author">Collen Houver</p>
+                                <div class="book-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span>(234)</span>
+                                </div>
+                                <div class="book-price">
+                                    <span class="price-current">R$ 74,90</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn page-prev" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <span class="page-dots">...</span>
+                        <button class="page-btn">52</button>
+                        <button class="page-btn page-next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <span>Livraria Aurora</span>
+                    </a>
+                    <p>Sua livraria online com o maior acervo de livros do Brasil. Qualidade, variedade e preços justos para todos os leitores.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#">Literatura</a></li>
+                        <li><a href="#">Ficção Científica</a></li>
+                        <li><a href="#">Romance</a></li>
+                        <li><a href="#">Biografias</a></li>
+                        <li><a href="#">Infantojuvenil</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Nossas Lojas</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Ajuda</h4>
+                    <ul>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Rastrear Pedido</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Formas de Pagamento</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+                    <p><i class="fas fa-phone"></i> (11) 4002-8922</p>
+                    <p><i class="fas fa-envelope"></i> contato@livrariaaurora.com.br</p>
+                    <p><i class="fas fa-clock"></i> Seg - Sex: 9h às 18h</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Livraria Aurora. Todos os direitos reservados.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-barcode"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+
+        // Sidebar toggle for mobile
+        document.getElementById('filterToggle').addEventListener('click', function() {
+            document.getElementById('catalogSidebar').classList.toggle('active');
+            document.body.classList.toggle('sidebar-open');
+        });
+
+        document.getElementById('sidebarClose').addEventListener('click', function() {
+            document.getElementById('catalogSidebar').classList.remove('active');
+            document.body.classList.remove('sidebar-open');
+        });
+
+        // View toggle (grid/list)
+        document.querySelectorAll('.view-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.view-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const view = this.dataset.view;
+                const grid = document.getElementById('catalogBooks');
+                if (view === 'list') {
+                    grid.classList.add('list-view');
+                } else {
+                    grid.classList.remove('list-view');
+                }
+            });
+        });
+
+        // Filter group toggle
+        document.querySelectorAll('.filter-title').forEach(title => {
+            title.addEventListener('click', function() {
+                const group = this.parentElement;
+                group.classList.toggle('collapsed');
+            });
+        });
+
+        // Price preset buttons
+        document.querySelectorAll('.preset-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

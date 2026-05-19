@@ -1,0 +1,649 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livraria Aurora - Sua Livraria Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<base target="_blank">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-content">
+                    <span class="header-promo"><i class="fas fa-truck"></i> Frete grátis em compras acima de R$ 99</span>
+                    <div class="header-links">
+                        <a href="#"><i class="fas fa-phone"></i> (11) 4002-8922</a>
+                        <a href="#"><i class="fas fa-envelope"></i> contato@livrariaaurora.com.br</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <div class="header-main-content">
+                    <a href="#" class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <span>Livraria Aurora</span>
+                    </a>
+                    <div class="search-bar">
+                        <input type="text" placeholder="Busque por título, autor ou ISBN...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <div class="header-actions">
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-user"></i>
+                            <span>Entrar</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-heart"></i>
+                            <span>Favoritos</span>
+                        </a>
+                        <a href="#" class="action-btn cart-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">3</span>
+                            <span>Carrinho</span>
+                        </a>
+                    </div>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav" id="mainNav">
+            <div class="container">
+                <ul class="nav-list">
+                    <li><a href="#" class="active">Início</a></li>
+                    <li><a href="lancamentos.html">Lançamentos</a></li>
+                    <li><a href="#">Mais Vendidos</a></li>
+                    <li><a href="#">Ficção</a></li>
+                    <li><a href="#">Não-Ficção</a></li>
+                    <li><a href="#">Infantojuvenil</a></li>
+                    <li><a href="#">Didáticos</a></li>
+                    <li><a href="#">Ofertas</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-tag">Coleção Especial</span>
+                <h1>Descubra Mundos Incríveis em Cada Página</h1>
+                <p>Mais de 50.000 títulos esperando por você. Do clássico ao contemporâneo, temos o livro perfeito para cada leitor.</p>
+                <div class="hero-buttons">
+                    <a href="catálogo.html" class="btn btn-primary">Explorar Catálogo</a>
+                    <a href="#" class="btn btn-secondary">Ver Ofertas</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="img/box o principe cruel.jpg" alt="Livros empilhados">
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number">50K+</span>
+                <span class="stat-label">Títulos</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">15K+</span>
+                <span class="stat-label">Autores</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">100K+</span>
+                <span class="stat-label">Leitores</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">4.9</span>
+                <span class="stat-label">Avaliação</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Categorias em Destaque</h2>
+                <a href="#" class="view-all">Ver todas <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-feather-alt"></i></div>
+                    <h3>Literatura</h3>
+                    <span>2.450 livros</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-flask"></i></div>
+                    <h3>Ciências</h3>
+                    <span>1.820 livros</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-landmark"></i></div>
+                    <h3>História</h3>
+                    <span>1.340 livros</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-child"></i></div>
+                    <h3>Infantil</h3>
+                    <span>3.200 livros</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Filosofia</h3>
+                    <span>980 livros</span>
+                </a>
+                <a href="#" class="category-card">
+                    <div class="category-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Artes</h3>
+                    <span>1.560 livros</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Books -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Lançamentos</h2>
+                    <p>As novidades mais esperadas do mundo literário</p>
+                </div>
+                <div class="section-tabs">
+                    <button class="tab-btn active">Todos</button>
+                    <button class="tab-btn">Ficção</button>
+                    <button class="tab-btn">Não-Ficção</button>
+                </div>
+            </div>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-badge">Novo</div>
+                    <div class="book-image">
+                        <img src="img/Cidade dos Ossos.jpg" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Fantasia</span>
+                        <h3>Cidade Dos Ossos</h3>
+                        <p class="book-author">Cassandra Clare</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(128 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-old">R$ 59,90</span>
+                            <span class="price-current">R$ 47,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-badge badge-sale">-20%</div>
+                    <div class="book-image">
+                        <img src="img/harry potter.jpg" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Fantasia</span>
+                        <h3>Harry Potter</h3>
+                        <p class="book-author">J.K Rolling</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(342 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-old">R$ 79,90</span>
+                            <span class="price-current">R$ 63,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="img/Como Eu Era Antes de Você ].webp" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Romance</span>
+                        <h3>Como Eu era Antes de Você</h3>
+                        <p class="book-author">JOJO Moyes</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>(89 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-current">R$ 54,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-badge">Novo</div>
+                    <div class="book-image">
+                        <img src="img/divergente.jpg" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Ficcão Cientifica</span>
+                        <h3>Divergente</h3>
+                        <p class="book-author">Veronica Roth</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(256 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-current">R$ 69,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-badge badge-sale">-30%</div>
+                    <div class="book-image">
+                        <img src="img/Noiva.jpg" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Romance</span>
+                        <h3>Noiva</h3>
+                        <p class="book-author">Ali Razehood</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(512 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-old">R$ 49,90</span>
+                            <span class="price-current">R$ 34,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-image">
+                        <img src="img/maze runner].webp" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Ficcão Cientifica</span>
+                        <h3>Maze Runner</h3>
+                        <p class="book-author">James Dasher</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span>(178 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-current">R$ 59,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-badge">Novo</div>
+                    <div class="book-image">
+                        <img src="img/incipt.br_ Loja Kindle" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Dark Romance</span>
+                        <h3>Incipt</h3>
+                        <p class="book-author">Leonor de Carvalho</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                            <span>(203 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-current">R$ 44,90</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-badge badge-sale">-15%</div>
+                    <div class="book-image">
+                        <img src="img/corrupt.jpg" alt="Capa do livro">
+                        <div class="book-overlay">
+                            <button class="overlay-btn"><i class="fas fa-eye"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-heart"></i></button>
+                            <button class="overlay-btn"><i class="fas fa-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                    <div class="book-info">
+                        <span class="book-category">Dark Romance</span>
+                        <h3>Corrupt</h3>
+                        <p class="book-author">Penelope Douglas</p>
+                        <div class="book-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>(445 avaliações)</span>
+                        </div>
+                        <div class="book-price">
+                            <span class="price-old">R$ 64,90</span>
+                            <span class="price-current">R$ 55,10</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="#" class="btn btn-outline">Ver Mais Livros</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-text">
+                    <span class="promo-tag">Oferta Relâmpago</span>
+                    <h2>Box Clássicos da Literatura Brasileira</h2>
+                    <p>5 obras imortais em edição especial com 40% de desconto. Edição limitada com capa dura e marcadores exclusivos.</p>
+                    <div class="promo-price">
+                        <span class="promo-old">R$ 299,90</span>
+                        <span class="promo-current">R$ 179,90</span>
+                    </div>
+                    <a href="#" class="btn btn-primary">Aproveitar Oferta</a>
+                    <div class="promo-timer">
+                        <div class="timer-item">
+                            <span class="timer-number">02</span>
+                            <span class="timer-label">Dias</span>
+                        </div>
+                        <div class="timer-item">
+                            <span class="timer-number">14</span>
+                            <span class="timer-label">Horas</span>
+                        </div>
+                        <div class="timer-item">
+                            <span class="timer-number">35</span>
+                            <span class="timer-label">Min</span>
+                        </div>
+                        <div class="timer-item">
+                            <span class="timer-number">48</span>
+                            <span class="timer-label">Seg</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="promo-image">
+                    <img src="img/olvo de carválio.jpg" alt="Box de livros">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="bestsellers">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Mais Vendidos</h2>
+                    <p>Os livros que os leitores mais amam</p>
+                </div>
+            </div>
+            <div class="bestsellers-grid">
+                <div class="bestseller-card">
+                    <span class="bestseller-rank">01</span>
+                    <div class="bestseller-image">
+                        <img src="img/Duna.jpg" alt="Livro">
+                    </div>
+                    <div class="bestseller-info">
+                        <h3>Duna </h3>
+                        <p>Frank Hebert</p>
+                        <div class="bestseller-price">R$ 47,90</div>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <span class="bestseller-rank">02</span>
+                    <div class="bestseller-image">
+                        <img src="img/Jogos vorazes.jpg" alt="Livro">
+                    </div>
+                    <div class="bestseller-info">
+                        <h3>Jogos Vorazes</h3>
+                        <p>Sussana Colins</p>
+                        <div class="bestseller-price">R$ 63,90</div>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <span class="bestseller-rank">03</span>
+                    <div class="bestseller-image">
+                        <img src="img/Acotar.webp" alt="Livro">
+                    </div>
+                    <div class="bestseller-info">
+                        <h3>A corte de rosas e espinhos</h3>
+                        <p>Sarah.J Mass</p>
+                        <div class="bestseller-price">R$ 34,90</div>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <span class="bestseller-rank">04</span>
+                    <div class="bestseller-image">
+                        <img src="img/Caraval - Stephanie Garber.jpg" alt="Livro">
+                    </div>
+                    <div class="bestseller-info">
+                        <h3>Caraval</h3>
+                        <p>Sthephanie Garber</p>
+                        <div class="bestseller-price">R$ 55,10</div>
+                    </div>
+                </div>
+                <div class="bestseller-card">
+                    <span class="bestseller-rank">05</span>
+                    <div class="bestseller-image">
+                        <img src="img/A Hipótese do Amor – Ali Hazelwood.webp" alt="Livro">
+                    </div>
+                    <div class="bestseller-info">
+                        <h3>A Hipóstese Do Amor</h3>
+                        <p>Ali Hazelwood</p>
+                        <div class="bestseller-price">R$ 54,90</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Entrega Rápida</h3>
+                    <p>Receba seus livros em até 48h nas capitais</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Compra Segura</h3>
+                    <p>Ambiente 100% seguro com criptografia SSL</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-undo-alt"></i></div>
+                    <h3>Devolução Fácil</h3>
+                    <p>7 dias para devolver sem complicações</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Suporte 24/7</h3>
+                    <p>Atendimento especializado todos os dias</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Fique por Dentro das Novidades</h2>
+                    <p>Assine nossa newsletter e receba lançamentos, ofertas exclusivas e dicas de leitura diretamente no seu e-mail.</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Digite seu e-mail" required>
+                    <button type="submit" class="btn btn-primary">Assinar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fas fa-book-open"></i>
+                        <span>Livraria Aurora</span>
+                    </a>
+                    <p>Sua livraria online com o maior acervo de livros do Brasil. Qualidade, variedade e preços justos para todos os leitores.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#">Literatura</a></li>
+                        <li><a href="#">Ficção Científica</a></li>
+                        <li><a href="#">Romance</a></li>
+                        <li><a href="#">Biografias</a></li>
+                        <li><a href="#">Infantojuvenil</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Nossas Lojas</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Ajuda</h4>
+                    <ul>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Rastrear Pedido</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Formas de Pagamento</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+                    <p><i class="fas fa-phone"></i> (11) 4002-8922</p>
+                    <p><i class="fas fa-envelope"></i> contato@livrariaaurora.com.br</p>
+                    <p><i class="fas fa-clock"></i> Seg - Sex: 9h às 18h</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Livraria Aurora. Todos os direitos reservados.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-barcode"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('mainNav').classList.toggle('active');
+        });
+
+        // Tab switching
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
